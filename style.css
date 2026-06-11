@@ -1,0 +1,134 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+body{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  line-height: 1.6;
+  background-color:#fff8f0;
+  color:#444;
+  text-transform: capitalize;
+}
+
+header{
+  background-color: #652a0e;
+  padding: 10px 20px ;
+  color: #fafada;
+  box-shadow: 3px 3px  4px rgba(0.2,0.2, 0.2, 0.6);
+  text-align: center;
+  margin:0 10px;
+  border-radius: 10px;
+}
+
+header h1{
+  font-size:2.5rem ;
+  margin-bottom: 10px;
+}
+
+nav{
+  background: #fafada ;
+  padding:20px 10px;
+  text-align: center;
+  margin: 10px;
+ border-radius:10px;
+  box-shadow: 2px 2px  4px rgba(0.2,0.2, 0.2, 0.6);
+}
+
+nav a {
+  color: #652a0e;
+  margin: 0 10px ;
+  text-decoration: none;
+  font-weight: bold ;
+}
+
+.Section{
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: auto ;
+}
+
+.Section h2{
+  margin-bottom:10px;
+  color: #652a0e;
+  text-align: center;
+  
+  
+}
+
+.Section p{
+  color: #652a0e;
+  font-size: 1em ;
+  
+}
+.image-gallery{
+  display: flex;
+  gap:20px;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+
+.image-gallery  .image-container{
+  width: 10%;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  background: #fafada;
+  border-radius: 32px 0 ;
+  box-shadow: 2px 2px 5px rgba(0.2,0.2, 0.2, 0.6) 
+}
+
+.image-gallery a{
+  text-decoration: none ;
+  color: #652a0e;
+}
+
+.image-gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+ul{
+  list-style: square;
+  color:#652a0e;
+  padding: 20px;
+}
+
+.cta{
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #652a0e;
+  color:#fafada;
+  margin: 20px ;
+  border-radius:0 32px 0 0;
+  box-shadow: 4px 4px 5px rgba(0.2,0.2, 0.2, 0.6);
+  
+  
+}
+.cta h2{
+  color:#fafada ;
+}
+
+.cta a{
+  background: #fafada;
+  color:#652a0e;
+  padding:15px;
+  text-decoration: none;
+  font-size: 15px;
+  border-radius:20px;
+  box-shadow: inset 0 4px 10px rgba(0.2, 0.2 ,0.2,0.4);
+}
+
+
+
+.cta p{
+  color: #fafada;
+  font-size: 17px;
+  
+  
+}
